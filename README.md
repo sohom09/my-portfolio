@@ -10,7 +10,7 @@
 
 **A modern, responsive personal portfolio website built with Next.js 16 and Tailwind CSS**
 
-[🌐 Live Demo](https://sohom-portfolio.vercel.app) · [📂 Repository](https://github.com/sohom09) · [💼 LinkedIn](https://www.linkedin.com/in/sohom-chakraborty-a3a855281)
+[🌐 Live Demo](https://my-portfolio-lyart-two-78.vercel.app/) · [📂 Repository](https://github.com/sohom09/my-portfolio) · [💼 LinkedIn](https://www.linkedin.com/in/sohom-chakraborty-a3a855281)
 
 </div>
 
