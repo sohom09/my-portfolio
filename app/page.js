@@ -131,6 +131,13 @@ export default function HomePage() {
                 📬 Contact Me
               </Link>
               <a
+                href="/Sohom_Chakraborty_Resume.pdf"
+                download="Sohom_Chakraborty_Resume.pdf"
+                className="btn-outline"
+              >
+                📄 Download CV
+              </a>
+              <a
                 href="https://github.com/sohom09"
                 target="_blank"
                 rel="noopener noreferrer"

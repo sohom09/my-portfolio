@@ -9,6 +9,7 @@ const navLinks = [
   { href: "/skills", label: "Skills", icon: "⚡" },
   { href: "/projects", label: "Projects", icon: "🚀" },
   { href: "/achievements", label: "Achievements", icon: "🏆" },
+  { href: "/resume", label: "Resume", icon: "📄" },
   { href: "/contact", label: "Contact", icon: "📬" },
 ];
 
